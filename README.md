@@ -3,6 +3,8 @@
 ![Next.js 16](https://img.shields.io/badge/Next.js-16-111827?logo=nextdotjs&logoColor=white)
 ![React 19](https://img.shields.io/badge/React-19-087EA4?logo=react&logoColor=white)
 ![Ollama local](https://img.shields.io/badge/Ollama-local-000000?logo=ollama&logoColor=white)
+[![Qwen2.5 1.5B for generation](https://img.shields.io/badge/Qwen2.5-1.5B-6950EF?logo=qwen&logoColor=white)](https://ollama.com/library/qwen2.5:1.5b)
+[![all-minilm for embeddings](https://img.shields.io/badge/all--minilm-embeddings-0369A1?logo=huggingface&logoColor=white)](https://ollama.com/library/all-minilm)
 
 **Knowledge, retrieved.** RAG Studio is a local playground for retrieval-augmented generation. It lets you follow a question from the documents it searches to the evidence the model sees.
 
