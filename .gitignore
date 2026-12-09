@@ -1,0 +1,9 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.rag-studio/
+.env*
+playwright-report/
+test-results/
+.DS_Store
